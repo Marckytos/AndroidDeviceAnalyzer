@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Android Device Analyzer"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:padding="20dp"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#AAAAAA"
+        android:textSize="20sp"
+        android:lineSpacingExtra="8dp"
+        android:fontFamily="sans-serif-medium"
+        android:textAlignment="center"/>
+
+    <ListView
+        android:id="@+id/listaOpciones"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#1E1E1E"
+        android:divider="#333333"
+        android:dividerHeight="2dp"/>
+
+    <FrameLayout
+        android:id="@+id/contenedorFragments"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/background_app"/>
+
+</LinearLayout>
